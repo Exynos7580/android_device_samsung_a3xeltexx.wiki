@@ -3,9 +3,9 @@ Manifest
 ```
 <manifest>
   <!-- lineage-15.1 -->
-  <project name="Exynos7580/android_device_samsung_a3xeltexx" path="device/samsung/a3xeltexx" remote="github" revision="oreo-8.1" />
-  <project name="Exynos7580/android_kernel_samsung_a3xelte" path="kernel/samsung/a3xeltexx" remote="github" revision="oreo-8.1" />
-  <project name="Exynos7580/android_vendor_samsung_a3xeltexx" path="vendor/samsung/a3xeltexx" remote="github" revision="oreo-8.1" />
+  <project name="Exynos7580/android_device_samsung_a3xeltexx" path="device/samsung/a3xeltexx" remote="github" revision="lineage-15.1" />
+  <project name="Exynos7580/android_kernel_samsung_a3xelte" path="kernel/samsung/a3xeltexx" remote="github" revision="lineage-15.1" />
+  <project name="Exynos7580/android_vendor_samsung_a3xeltexx" path="vendor/samsung/a3xeltexx" remote="github" revision="lineage-15.1" />
   <project name="Exynos7580/android_vendor_samsung_exynos7580-common" path="vendor/samsung/exynos7580-common" remote="github" revision="lineage-15.1" />
   <project name="ivanmeler/android_hardware_samsung_slsi-cm_exynos" path="hardware/samsung_slsi-cm/exynos" remote="github" revision="lineage-15.0" />
   <project name="ivanmeler/android_hardware_samsung_slsi-cm_exynos5" path="hardware/samsung_slsi-cm/exynos5" remote="github" revision="lineage-15.1" />
