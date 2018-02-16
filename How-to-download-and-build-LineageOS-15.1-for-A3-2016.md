@@ -16,6 +16,7 @@ mkdir ~/bin
 echo "PATH=~/bin:$PATH" >> ~/.bashrc
 curl https://storage.googleapis.com/git-repo-downloads/repo > ~/bin/repo
 chmod a+x ~/bin/repo
+. ~/.bashrc
 
 # Establish working environment
 mkdir LineageOS
@@ -26,7 +27,7 @@ git config --global user.name "Your Name"
 git config --global user.email "you@example.com"
 
 # Syncing LineageOS repositories/sources (~25 to 30GB)
-repo init -u git://github.com/LineageOS/android.git -b staging/lineage-15.1
+repo init -u git://github.com/LineageOS/android.git -b lineage-15.1
 
 # Launch the sync
 repo sync
